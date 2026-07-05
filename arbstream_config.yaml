@@ -1,0 +1,38 @@
+# arbstream configuration
+# Path: arbstream_config.yaml
+
+symbols:
+  - symbol: BTCUSDT
+    binance_symbol: btcusdt
+    bybit_symbol: BTCUSDT
+  - symbol: ETHUSDT
+    binance_symbol: ethusdt
+    bybit_symbol: ETHUSDT
+  - symbol: BNBUSDT
+    binance_symbol: bnbusdt
+    bybit_symbol: BNBUSDT
+
+exchanges:
+  - name: binance
+    ws_url: "wss://fstream.binance.com/ws"
+    enabled: true
+  - name: bybit
+    ws_url: "wss://stream.bybit.com/v5/public/linear"
+    enabled: true
+
+ws_backend:
+  backend: standard       # "standard" | "high_perf" (future)
+
+ui:
+  refresh_interval_ms: 200
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  enabled: true
+
+ping:
+  enabled: true
+  interval_seconds: 10.0
+
+latency_window_size: 500

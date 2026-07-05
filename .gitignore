@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+*.DS_Store
+Thumbs.db
+
+# Config overrides (local)
+*.local.yaml
+
+# Logs
+*.log
+
+# Agent notes
+AGENTS.md
