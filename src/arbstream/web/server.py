@@ -298,6 +298,8 @@ _HTML = """\
   .header .loc { color: #484f58; font-size: 12px; }
   .header .msg { color: #58a6ff; font-size: 14px; }
   .header .powered { margin-left: auto; color: #8b949e; font-size: 13px; font-weight: 700; letter-spacing: 0.3px; }
+  .powered-link { text-decoration: none; }
+  .powered-link:hover .powered { color: #58a6ff; }
   .metrics { display: grid; gap: 12px; margin-bottom: 20px; }
   .row { display: flex; gap: 24px; flex-wrap: wrap; }
   .card { display: flex; gap: 16px; flex-wrap: wrap; }
@@ -352,7 +354,7 @@ _HTML = """\
   <span class="ts" id="ts"></span>
   <span class="loc" id="loc">__LOCATION__</span>
   <span class="msg" id="msg_s"></span>
-  <span class="powered">powered by repchinskiy</span>
+  <a href="https://github.com/repchinskiy" target="_blank" class="powered-link"><span class="powered">powered by repchinskiy</span></a>
 </div>
 
 <div class="metrics" id="metrics"></div>
